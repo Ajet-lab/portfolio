@@ -6,7 +6,7 @@
 
 A fast, accessible, statically generated portfolio built with Next.js, TypeScript, Tailwind CSS and Framer Motion, deployed on Vercel.
 
-[**Live site**](https://mustaf-plum.vercel.app) · [**GitHub**](https://github.com/Ajet-lab) · [**LinkedIn**](https://linkedin.com/in/ajetunmobi-mustapha-85700b309) · [**Resume (PDF)**](https://mustaf-plum.vercel.app/Mustapha_Resume.pdf)
+[**Live site**](https://mustaf-plum.vercel.app) · [**GitHub**](https://github.com/Ajet-lab) · [**LinkedIn**](https://linkedin.com/in/ajetunmobi-mustapha-85700b309) · [**Resume**](https://mustaf-plum.vercel.app/Mustapha_Resume.pdf)
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white)
