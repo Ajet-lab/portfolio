@@ -2,7 +2,7 @@
 
 # De.Exceptional
 
-### Personal portfolio of **Mustapha Olamilekan Ajetunmobi**, Cloud & DevOps Engineer
+### **Mustapha Olamilekan Ajetunmobi**, Cloud & DevOps Engineer
 
 A fast, accessible, statically generated portfolio built with Next.js, TypeScript, Tailwind CSS and Framer Motion, deployed on Vercel.
 
