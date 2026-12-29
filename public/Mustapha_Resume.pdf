@@ -2,7 +2,11 @@
 %“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
+<<<<<<< HEAD
 /F1 2 0 R /F2 3 0 R
+=======
+/F1 2 0 R /F2 3 0 R /F3 6 0 R
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 >>
 endobj
 2 0 obj
@@ -19,19 +23,36 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://linkedin.com/in/ajetunmobi-mustapha-85700b309)
+<<<<<<< HEAD
 >> /Border [ 0 0 0 ] /Rect [ 144.6696 727.5447 358.731 739.3047 ] /Subtype /Link /Type /Annot
+=======
+>> /Border [ 0 0 0 ] /Rect [ 155.0735 680.5 362.582 691.9 ] /Subtype /Link /Type /Annot
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 >>
 endobj
 5 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/Ajet-lab)
+<<<<<<< HEAD
 >> /Border [ 0 0 0 ] /Rect [ 366.7278 727.5447 450.606 739.3047 ] /Subtype /Link /Type /Annot
+=======
+>> /Border [ 0 0 0 ] /Rect [ 375.616 680.5 456.9265 691.9 ] /Subtype /Link /Type /Annot
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 >>
 endobj
 6 0 obj
 <<
+<<<<<<< HEAD
 /Annots [ 4 0 R 5 0 R ] /Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 14 0 R /Resources <<
+=======
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+7 0 obj
+<<
+/Annots [ 4 0 R 5 0 R ] /Contents 14 0 R /MediaBox [ 0 0 612 792 ] /Parent 13 0 R /Resources <<
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -39,6 +60,7 @@ endobj
 >> /Type /Page
 >>
 endobj
+<<<<<<< HEAD
 7 0 obj
 <<
 /A <<
@@ -51,17 +73,30 @@ endobj
 /A <<
 /S /URI /Type /Action /URI (https://campus-top-up.vercel.app)
 >> /Border [ 0 0 0 ] /Rect [ 74.77633 647.9447 188.0643 659.7047 ] /Subtype /Link /Type /Annot
+=======
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Ajet-lab/Ajet-Linux-Command-Mastery-Challenge)
+>> /Border [ 0 0 0 ] /Rect [ 126.4175 620.3 409.4135 632.9 ] /Subtype /Link /Type /Annot
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 >>
 endobj
 9 0 obj
 <<
 /A <<
+<<<<<<< HEAD
 /S /URI /Type /Action /URI (https://github.com/Ajet-lab/Ajet-Linux-Command-Mastery-Challenge)
 >> /Border [ 0 0 0 ] /Rect [ 103.6373 564.4447 367.7669 576.2047 ] /Subtype /Link /Type /Annot
+=======
+/S /URI /Type /Action /URI (https://qrforge-livid.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 129.9245 557.8 236.1215 570.4 ] /Subtype /Link /Type /Annot
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 >>
 endobj
 10 0 obj
 <<
+<<<<<<< HEAD
 /A <<
 /S /URI /Type /Action /URI (https://qrforge-livid.vercel.app)
 >> /Border [ 0 0 0 ] /Rect [ 74.77633 466.5447 173.8935 478.3047 ] /Subtype /Link /Type /Annot
@@ -70,6 +105,9 @@ endobj
 11 0 obj
 <<
 /Annots [ 7 0 R 8 0 R 9 0 R 10 0 R ] /Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 14 0 R /Resources <<
+=======
+/Annots [ 8 0 R 9 0 R ] /Contents 15 0 R /MediaBox [ 0 0 612 792 ] /Parent 13 0 R /Resources <<
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -77,19 +115,36 @@ endobj
 >> /Type /Page
 >>
 endobj
+<<<<<<< HEAD
 12 0 obj
 <<
 /PageMode /UseNone /Pages 14 0 R /Type /Catalog
+=======
+11 0 obj
+<<
+/PageMode /UseNone /Pages 13 0 R /Type /Catalog
+>>
+endobj
+12 0 obj
+<<
+/Author (Mustapha Olamilekan Ajetunmobi) /CreationDate (D:20261003015259+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261003015259+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Mustapha Olamilekan Ajetunmobi - Cloud & DevOps Engineer Resume) /Trapped /False
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 >>
 endobj
 13 0 obj
 <<
+<<<<<<< HEAD
 /Author (Mustapha Olamilekan Ajetunmobi) /CreationDate (D:20261229005100+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261229005100+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Mustapha Olamilekan Ajetunmobi \204 Resume) /Trapped /False
+=======
+/Count 2 /Kids [ 7 0 R 10 0 R ] /Type /Pages
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 >>
 endobj
 14 0 obj
 <<
+<<<<<<< HEAD
 /Count 2 /Kids [ 6 0 R 11 0 R ] /Type /Pages
 >>
 endobj
@@ -138,4 +193,48 @@ trailer
 >>
 startxref
 7183
+=======
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2587
+>>
+stream
+Gau`U>BAd`(4OT53)<iP((ai`m*cM4GLK8Q-BQJG<F1=j7Ytu-,We\sp;cWaI)-@-pWQYf7:@1ZP.l#7c8gag#(B6oog41e-(KH>_6dU\!Rp9oYaiO?H1o:HRD8"[n6t4[nEP`&gsFB$ItgnHE]'@'i^stgL0D^IlaT^!VZrK'BO0FGQD9pf,FHeH=4>j`a64F2h^?UZl`9j#oJ8$?@JMS?<2Ldq?h&2r`98".%KP,gJD%9?mU2.$2dM,'@EPD3)FMC^p7Q2hB#!LqfBtYIUPGR/CHS*D?,@u!SG[#KZ[g0jfBMs=Ea-CA=L]DSDeO<LVh"I-Y0kSW13'9%R0c6']7E;Hd$b0G1YpD9b[h^/+s@9L?Se;]7K>9:epk"J!%!`mRR:`G]G`#U1eFI(Y?717KZ%)(>4sUu86F73GZ[R=7<V#%rp[;7LP'KJDnA4W=hpaZ\n7)YrL?=>H[qXg@;"Nl%:`rg_a95*TsA$t-/3O<f,<NkSUde6E=VIpaAXnCWu3YA8C+7+IiUT(iK]<A"c`Ua2WM1)*@b$(08h%'bg^:j3,7:)cG*$gMs:.c1kWd'e^`mWpHmquOPfU*G]LFNY@m'l]<b%H(kR[8=EkXt6Efl^*H%E/e2+Sk5R6LQ\L^?=<EZo90sL09*<ofbdl!5#%@?^4*_W.<)HJU;'A0"<@>eX$_]th(`Y\\4ngL^JAh6RS"L8M?`+1&__KaRbdJ]dK9.C(tE"TP;P']u(ZjS`/C.h2]LQcTTPpPVgrKaV?E'`QnXeDt4,7oAr]d+=,8=K$%hn^ZkU2*<.JuAS`@R7Y[GpEB35cH-OJj3-dO^/g%6D-<SbL-=/^iAamhLA7lBu"3oq&l;3&4e,%G^;Qf6t%:]<WRrha.l%>/(e2h$FPqm20T1G[q,So3#+2KCD+/@0"`gNFTB8GR]b?4gD[q\Diu-W\Wb+T9lQH?8*i?s".Gm]"Djj>-82pP]e'Nl)Yk(U4mSGS*:jFH6Y35T#TE8eJtrI'O1'25_,,&rCcJ8<OIfj"Jh+819cYu<E=>o:NI"PrMRR>#k,GtK-9EiOo\2tYBR6&)XY01@i/rMnE@[a>2UZ3S_%`.a\""gL6TA)[aFo:?bo>fC)'i;rn&`V:UNJY>7&'(!3oI"("I+^5bssM>Os]"R8?@`7f-@si,#Uhh](SYBc#PT=G!-irY5'fCbnfbD26M"XP?lqFcTW6C%'c,736jK$^O1Xt6(IjW92d.6Q?JpV(:m<]SNi9"TF[Y*aCKV8$526#@sDTi*0)qeK6\Z12Tq;hA0(Z>lSA0a0Bfnk7.qdTXAB4DS\AdS3tc4+dbNU@SO#DbZel0Uj,d'@cllI@a5&5)Ou-[<Js7(0Ds]Y\]d.:/,>U`r!e#R)V[?[R^-eKV>8ER$hn$qnj*Zu/#@*CIpf-J^X/_=O)J&9js3tLNc3&c:;6X8qd"P'ZR6YX6iX+`+4";"M)PE&LX340O%4IcnPWrZG10MFEkI*FA5LL8]8A0n31Io&c0u^Fn4W(;n$)ZmEM\d[<B9%iE4V%6[VY7kK9,h.k:N2/Y#Y';$L6(A^-]#XE#:J0RWGc*,Uj/C,Fu-\":9MX$pErt]XODtH0oXSpMJ7:je%RT.0/$:RJ-X9_6U@u&!EU]pi!Xiahn<l$HdI6M7u"n+XgH,fS!=l3h8'g<hA.&,X/Ec+i!/3J?*44F^6G`bYi27*h)i_"_uj%;H>-WnXp@M_T.GR/Q)iWB;FA/JL@^k<W&@;O`gW^)Mp&tY?f[FtBS4r^IBE>>(Af0K2QNcO<9sEtQ03[4Oa_m)Q2F199`eOAk6?+OO8kQbLPm-A^YmF3ALNNoeG6#VI`K_=_ktpThG@ncT[c4ke`CcjTXCir)V^+#@iI75%I8W6rAASWZ66,kHsI[mmI\OBj.IPdYmi\?(R1qup'80VW)WTopO1TR2!Cksp^h?]o)N9hUG?Ku-QC=)&/0Ue@kifQ$-JUM,I'pe7#QTI54PAsonl>fG<?f(`.S4AQ*`IQf"7nZIZmO^1255srH=S/$_d,bd[EW\B"<V^MQ/Y)i<;kl4eTm^iH(;]Q6hZQi`HpAB\<Slp-6\Cdg^T^S`qA-08aV&cfM3\nsr/t&MGW13.E0L=Op!<P\$]'"a-m^:eVR4Xo!Gc!(F5TZ'<[/B$l0\`pmH]L`^WYb0pc(0^PH^4T@gj(a"l;YQN6_\R?]3_JK?*Q$)/SnttrG,aEEQ8>?169mM,jVU%9Am`tkOKLNs(_@Nj9L;Tdk.e@X"+KF\ie/`S:&*nt5(6/krRe4t-47mu?UYeWM18Z*;JPM!2gF<_764"PD-BRUoo7`]i0oI)HF$"RIV8KujW#90:A>.Br[,\fIqK\M8ml;_.aK;C]22q'W)aC^t0?45&WWTafand>0If8,$W:\u_Kr/_$n^!>]>WD;RJ!pMh5Vo((1#OANBS_Y@IainfW-=9r:SPi(jZZAN6D]OeUIp_]H*Qg&kF2oA8/lqBi[sb4k!I%t0Lj&#9/V_9@7OCa\uRZ"KAR)`+-76bf[/rJ>`W>#Yu+Mr@RNo.1A+TQ[7N1ATZ0rWjr6u&\uJ"IKM<(>R=TiNK<tRY0l:lS~>endstream
+endobj
+15 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1416
+>>
+stream
+Gau`S969)P&AI`dqR"4XJ]A90@;c:==f.@D@'d1p>_E\WN,<iN)2>0en_95O.ksDs]9sAL(2Bi!?h`0SNWgbY/H#ueJBIpV?<L[h&Bqt*)(c,s_$b#8C0%mnD<#0)jkqqRC\NSs;b?=N+o,.pot4DV[Rs8re:+:C"M<;pQsJ2+[_]1"X4)7.E8%FSfe.Ce/2pf>@T7)pAZ;r?<N3+thR1rG]E-fI8"Xe^It1o5_=-[)qpO3Epg'IRC](/DFCAHJoP$%iG_1pM#^ic5rg>G+.UQkGl(Y1j^=_IbFstQIKqmL\__IV_Z@QeWjPQZWj-V)J\0799@KZR!&k+W[:jB53%QL>r?'84'4YWhjG.%Sqf\q?jD&mpBV6/9EJ$:sSXW&!V@6sW0.liIo>*h]XdMWV;UrYok$iGPuB0246%TLMN<3To,JV>C(+JI^r#'1PW^_sGN0hl1g$b2d+&[O#u4NSM'd4cA1DAnUL<8^/:_QUHQ7l4@'_%X3oPp^X]a9@^9XT=T6Q]MOq;Ugm])V[!s)T@TmO8XV9Q"r"dl@g]KK#V%n+L@F]$rLc9`gM?:X_kKd"iT^(%fn[kEYOTs5sgEIAu5*[N<]<M9_1[7)HcHd%pn.2!)(0WT;fp,rgsY0,hXDQTjXkL:<5=acT%0:hFC51MhFK5%Kd^BR<nCGZ?,DA-kF"i_osj4g7[f&)m,$5?GFL<:Y8og/c9bT_>WLN9mO`((RmWS.lgnLTY=h)0qT@TkE!;&Q-G+YMh)@'Zcq<=RGuIsMOsoe>#j,H,o,QkI)X(5K\VWnK$5WjU5<nN(I(.8^$&GDp/V)U<CT`Hp+g9Ce0LI01u]H[:=aO@S<=<$L`o_7('Oo]A!3]$$X]'QDTDVB%!je*T!Al$T4:0M<!-@PLo3[&#b%U2IC>k()$3__<!g]V[J,;+ASIR[k>K:LcX34mf*VYXr/ug*"j-=0bS<(+&R2N.J[[p9,6NRD%U,oh@>2Y"OJm?AFXjTY?e)<(K1Wfo$qIdFhkmnYPn15)08erJ2kS+?Y))CW9'.sBcs-*tY;o8h%(*gE\:KG3W&K"sTRe,HU0^fh9>_8LnG-=lM4icQ$^T0!g+W4us&$E/Ct!RXVDaGSo9m+\$\90,D,?)I=>a`(BX3=r+fQZIU.MD4naC0i`J"DlQAkTA54lO.0YA;><:Sp+kR@_`2=BFkJ)>P3Tm,8chO[*:m\pV1?'t(W5?2'Yj*_6J`4gn:&.!l9%!&:BKk,7)qo]rH$cb"/K7/0e-&E=KmakLoI><^j'*mrM-C^4W`e,>@<sXjR5Vi^4Njj'1.2^q:]j"=6+6n@G#TG\GTJGV(6Y^c$+]>']=V;"]1f?:Glo!=C0la4^]18/&J9Dc;Js*IF3RKq'1$+!!gsC:<b9/5%+2J:4M4YUp[=82)prAp~>endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000529 00000 n 
+0000000701 00000 n 
+0000000816 00000 n 
+0000001035 00000 n 
+0000001245 00000 n 
+0000001423 00000 n 
+0000001643 00000 n 
+0000001713 00000 n 
+0000002061 00000 n 
+0000002128 00000 n 
+0000004807 00000 n 
+trailer
+<<
+/ID 
+[<c73590550ea4b65f6eb34b07ad1ef2f8><c73590550ea4b65f6eb34b07ad1ef2f8>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 12 0 R
+/Root 11 0 R
+/Size 16
+>>
+startxref
+6315
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 %%EOF

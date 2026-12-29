@@ -2,7 +2,11 @@ export const site = {
   name: "Mustapha Olamilekan Ajetunmobi", short: "Mustapha Ajetunmobi", title: "Cloud & DevOps Engineer",
   location: "Ile-Ife, Osun State, Nigeria",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com",
+<<<<<<< HEAD
   description: "Cloud & DevOps engineer in training from Ile-Ife, Nigeria. Graduate of the IOTB TECH Cloud & DevOps Fellowship. Hands-on with Linux, AWS EC2, Terraform, Docker, CI/CD and Git, with a B.Sc. in Software Engineering underway at OAU.",
+=======
+  description: "Cloud & DevOps engineer in training from Ile-Ife, Nigeria. Hands-on with Linux, AWS EC2, Terraform, Docker and Git, with a B.Sc. in Software Engineering underway at OAU.",
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
   email: "ajetunmobimustapha123@gmail.com",
   github: "https://github.com/Ajet-lab",
   linkedin: "https://linkedin.com/in/ajetunmobi-mustapha-85700b309",
@@ -40,9 +44,15 @@ export const skills = {
 };
 
 export const experience = [
+<<<<<<< HEAD
   { org: "IOTBTECH", role: "Cloud & DevOps Engineering Fellow", place: "Remote", period: "April 2026 – December 2026", status: "Completed",
     points: ["Completed the nine-month IOTB TECH Cloud & DevOps Fellowship with TekTariq IT Solutions, built on hands-on labs and team projects.", "Provisioned and managed cloud infrastructure with Terraform and practised containerized application deployment.", "Linux administration: permissions, users, processes, services, networking, SSH and system logging.", "Worked with fellow cloud engineers on the CivicSpring capstone: CI/CD, deployment and the production domain."],
     tags: ["AWS", "Terraform", "Docker", "Ansible", "CI/CD", "Linux", "Git/GitHub"] },
+=======
+  { org: "IOTBTECH", role: "Cloud & DevOps Engineering Fellow", place: "Remote", period: "March 2026 – Present",
+    points: ["Structured, hands-on Cloud and DevOps labs and technical projects.", "Provisioning and managing cloud infrastructure with Terraform; practising containerized application deployment.", "Linux administration: permissions, users, processes, services, networking, SSH and system logging.", "Collaborating with fellow participants on a capstone project."],
+    tags: ["AWS", "Terraform", "Docker", "Ansible", "Linux", "Git/GitHub"] },
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
   { org: "Inspiration Technology (Inspitech)", role: "Technical Apprentice", place: "Ifako-Ijaiye, Lagos", period: "January 2024 – Present",
     points: ["Systematic diagnosis of mobile hardware and software faults.", "Firmware flashing, software updates, network unlocking and device configuration.", "Day-to-day work with networking, operating-system configuration and specialised diagnostic tools."],
     tags: ["Troubleshooting", "Firmware", "Networking", "OS configuration"] },
@@ -51,6 +61,7 @@ export const experience = [
     tags: ["Microsoft Office", "Graphics", "Intro web dev"] },
 ];
 
+<<<<<<< HEAD
 export const teamProjects = [
   { title: "CivicSpring", kind: "Capstone · IOTB TECH Fellowship", live: "https://www.civicspring.com.ng", liveLabel: "CivicSpring",
     role: "Cloud & DevOps Engineer",
@@ -71,6 +82,8 @@ export const teamProjects = [
 export const fellowship = { title: "Certificate of Completion", org: "IOTB TECH Fellowship × TekTariq IT Solutions Limited",
   detail: "Nine-month Cloud & DevOps training, April – December 2026", date: "26 December 2026", file: "/IOTB_Fellowship_Certificate.pdf" };
 
+=======
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 export const projects = {
   linux: { title: "30-Day Linux Command Mastery Challenge", stat: "300 commands, 30 days",
     why: "A daily discipline that took Linux from the file system to remote administration on AWS EC2.",
@@ -87,7 +100,11 @@ export const projects = {
 
 export const journey = [
   ["2023", "Computer & web foundations"], ["2024", "Troubleshooting & device systems"],
+<<<<<<< HEAD
   ["2025", "Software Engineering at OAU"], ["2026", "Cloud & DevOps fellowship, completed"], ["Next", "Kubernetes, CI/CD, advanced cloud"],
+=======
+  ["2025", "Software Engineering at OAU"], ["2026", "Cloud & DevOps"], ["Next", "Kubernetes, CI/CD, advanced cloud"],
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
 ] as const;
 
 export const more = [
@@ -96,6 +113,7 @@ export const more = [
   "Volunteer Umpire, Ojaja Table Tennis Championship",
   "CTO Member, OAU Table Tennis Team",
 ];
+<<<<<<< HEAD
 
 const M = "https://developer.mozilla.org/docs/";
 const U = "https://help.ubuntu.com/community/";
@@ -120,3 +138,5 @@ export const links: Record<string, string> = {
   "Text processing": "https://www.gnu.org/software/sed/manual/", Processes: "https://man7.org/linux/man-pages/man1/ps.1.html",
   Services: SD + "systemd.service.html", "Remote admin": "https://www.openssh.com/manual.html",
 };
+=======
+>>>>>>> 9dffc9bfc4edb9b4a811c1e595325397b7f7447b
